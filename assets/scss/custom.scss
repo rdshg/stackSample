@@ -61,3 +61,12 @@ footer.site-footer .powerby {
     }
 
 }    
+
+/* 统一文章详情页顶部特色图片的宽高比（例如统一为 3:1） */
+.article-page .main-article .article-image img {
+    width: 100%;
+    aspect-ratio: 3 / 1;   /* 强制锁定为 16:9 比例，也可改为 2 / 1 或固定 height: 360px */
+    object-fit: cover;      /* 居中裁剪超出部分，防止图片被压扁或拉伸变形 */
+    object-position: center;
+}
+
