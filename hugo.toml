@@ -1,4 +1,14 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+baseURL = 'https://kun.rdshg.com/'
+locale = 'en'
+title = "Kun's Blog"
 theme = 'hugo-theme-stack'
+
+[params.footer]
+    since = 2005
+
+[params]
+    favicon = 'img/image-01.png'
+
+[params.sidebar]
+    avatar   = 'img/image-01.png'
+    subtitle = "In the northern ocean there is a fish, called the Kun ..."
