@@ -21,6 +21,13 @@ theme = 'hugo-theme-stack'
     avatar   = 'img/image-01.png'
     subtitle = "北冥有鱼，其名为鲲..."
 
+[params.article]
+readingtime = false
+
+[params.dateFormat]
+published = '2006-01-02'
+lastUpdate = '2006-01-02 15:04'
+
 [[params.widgets.homepage]]
   type = "search"
 

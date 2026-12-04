@@ -1,0 +1,63 @@
+/* 调整右侧边栏小组件图标大小（默认 32px） */
+.right-sidebar .widget .widget-icon svg,
+.widget .widget-icon svg {
+    width: 22px;  /* 左侧菜单通常为 20px-25px，可根据视觉微调 */
+    height: 22px;
+    stroke-width: 1.5; /* 线条粗细，保持与左侧一致 */
+}
+
+/* 调整右侧边栏小组件标题字号（默认 1.6rem） */
+.right-sidebar .widget .widget-title,
+.widget .widget-title {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+/* 强制覆盖右侧边栏小组件布局 */
+aside.right-sidebar .widget,
+.sidebar .widget {
+    display: flex !important;
+    flex-direction: row !important;      /* 强制横向排列 */
+    flex-wrap: wrap !important;          /* 允许主体内容换行 */
+    align-items: center !important;      /* 图标与文字垂直居中对齐 */
+    justify-content: flex-start !important; /* 强制全部靠左对齐，解决居中凌乱问题 */
+    text-align: left !important;
+    gap: 8px;
+
+    /* 1. 图标样式 */
+    .widget-icon {
+        display: flex;
+        align-items: center;
+        margin: 0 !important;
+
+        svg {
+            width: 20px !important;
+            height: 20px !important;
+            stroke-width: 1.5;
+        }
+    }
+
+    /* 2. 标题样式 */
+    .widget-title {
+        font-size: 1.4rem !important;
+        margin: 0 !important;
+        line-height: 1.4;
+    }
+
+    /* 3. 强制搜索框、归档列表、标签云等主体内容换行并占满整行 */
+    > *:not(.widget-icon):not(.widget-title) {
+        flex-basis: 100% !important;
+        width: 100% !important;
+        margin-top: 6px;
+    }
+}
+
+
+/* 保持版权信息独立一行，将“使用 Hugo 构建 | 主题 Stack 由 Jimmy 设计”合并为一行 */
+footer.site-footer .powerby {
+    /* 隐藏原本的强制换行 */
+    br {
+        display: none !important;
+    }
+
+}    
