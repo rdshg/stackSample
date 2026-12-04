@@ -1,14 +1,48 @@
 baseURL = 'https://kun.rdshg.com/'
-locale = 'en'
+locale = 'zh'
 title = "Kun's Blog"
 theme = 'hugo-theme-stack'
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[permalinks]
+  post = "/p/:slug/"
+  page = "/:slug/"
+
+[params]
+    favicon = 'img/image-01.png'
+    description = 'The blog of Kun'
+    rssFullContent = true
+    mainSections = ["post"]
+
+
+[params.sidebar]
+    avatar   = 'img/image-01.png'
+    subtitle = "北冥有鱼，其名为鲲..."
+
+[[params.widgets.homepage]]
+  type = "search"
+
+[[params.widgets.homepage]]
+  type = "archives"
+  [params.widgets.homepage.params]
+    limit = 5
+
+[[params.widgets.homepage]]
+  type = "categories"
+  [params.widgets.homepage.params]
+    limit = 10
+
+[[params.widgets.homepage]]
+  type = "tag-cloud"
+  [params.widgets.homepage.params]
+    limit = 10
 
 [params.footer]
     since = 2005
 
-[params]
-    favicon = 'img/image-01.png'
 
-[params.sidebar]
-    avatar   = 'img/image-01.png'
-    subtitle = "In the northern ocean there is a fish, called the Kun ..."
+
+
+
