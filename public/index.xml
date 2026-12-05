@@ -5,7 +5,13 @@
         <description>Recent content on Kun&#39;s Blog</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh</language>
-        <lastBuildDate>Fri, 04 Dec 2026 13:45:45 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Sat, 05 Dec 2026 02:01:55 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Hugo Theme Stack</title>
+            <link>http://localhost:1313/p/hugo-theme-stack/</link>
+            <pubDate>Sat, 05 Dec 2026 02:01:55 +0000</pubDate>
+            <guid>http://localhost:1313/p/hugo-theme-stack/</guid>
+            <description>&lt;img src=&#34;http://localhost:1313/p/hugo-theme-stack/hugo-theme-stack.png&#34; alt=&#34;Featured image of post Hugo Theme Stack&#34; /&gt;&lt;h2 id=&#34;stack-主题使用备忘&#34;&gt;Stack 主题使用备忘&#xA;&lt;/h2&gt;&lt;h3 id=&#34;条件&#34;&gt;条件&#xA;&lt;/h3&gt;&lt;ol&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://gohugo.io&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;Hugo&lt;/a&gt; extended 版本（最新版 hugo 不分 stardard / extended 版本了）， min_version = &amp;ldquo;0.157.0&amp;rdquo; (Stack v4.0.3)。使用 apt 等安装，可能不是最新版 hugo。&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://git-scm.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;Git&lt;/a&gt;，方便版本管理及 git submodule 方式安装使用主题。&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://sass-lang.com/dart-sass/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;Dart Sass&lt;/a&gt;, 实现 sass / css 转译&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;</description>
+        </item><item>
             <title>Fluid Mechnics Basic</title>
             <link>http://localhost:1313/p/fluid-mechnics-basic/</link>
             <pubDate>Fri, 04 Dec 2026 13:45:45 +0000</pubDate>

@@ -19,6 +19,7 @@ theme = 'hugo-theme-stack'
 
 [params.sidebar]
     avatar   = 'img/image-01.png'
+    emoji    = '🦈'
     subtitle = "北冥有鱼，其名为鲲..."
 
 [params.article]

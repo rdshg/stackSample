@@ -5,10 +5,13 @@
     <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/tags/basic/</loc>
+    <lastmod>2026-12-04T13:45:45+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/categories/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/css/</loc>
+    <loc>http://localhost:1313/tags/fluid/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/fluid-mechanics/</loc>
@@ -17,19 +20,22 @@
     <loc>http://localhost:1313/p/fluid-mechnics-basic/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/html/</loc>
+    <loc>http://localhost:1313/tags/materials/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/markdown/</loc>
+    <loc>http://localhost:1313/tags/mechanics/</loc>
+    <lastmod>2026-12-04T13:45:45+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/mechanics-of-materials/</loc>
+    <lastmod>2026-12-04T13:45:45+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/p/mechanics-of-materials-basic/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-12-04T13:45:45+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/themes/</loc>
     <lastmod>2026-12-04T13:45:45+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/page/</loc>
