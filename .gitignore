@@ -1,2 +1,19 @@
-/public
-.hugo_bulid.lock
+# Hugo 构建输出与缓存
+public/
+resources/_gen/
+.hugo_build.lock
+
+# 依赖与模块（如果使用 Hugo Modules 可按需调整）
+node_modules/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# 本地草稿或私密文件（按需启用）
+# content/drafts/
+# .env
